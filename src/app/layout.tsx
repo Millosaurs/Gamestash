@@ -16,7 +16,7 @@ const lexend = Lexend({
   variable: "--font-geist-sans",
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://gamestash.vercel.app';
+const SITE_URL = process.env.NEXT_PUBLIC_APP_URL || '';
 
 export const metadata: Metadata = {
   title: {
@@ -66,7 +66,8 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: 'your-google-verification-code',
+    google: 'your-google-verification-code', // Replace with actual verification code
+  },
 };
 
 export default function RootLayout({
