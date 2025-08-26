@@ -16,10 +16,57 @@ const lexend = Lexend({
   variable: "--font-geist-sans",
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://gamestash.vercel.app';
+
 export const metadata: Metadata = {
-  title: "Gamestash",
+  title: {
+    default: "Gamestash - Level Up Your Gaming Experience",
+    template: "%s | Gamestash"
+  },
   description:
     "Level Up Your Gaming Experience. Discover, buy, and get inspired by premium, hand-picked gaming setups from the world's best creators.",
+  keywords: [
+    "gaming setups",
+    "gaming gear",
+    "gaming accessories",
+    "gaming marketplace",
+    "gaming equipment",
+    "pc builds",
+    "gaming peripherals"
+  ],
+  authors: [{ name: "Gamestash Team" }],
+  creator: "Gamestash",
+  publisher: "Gamestash",
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: SITE_URL,
+    title: 'Gamestash - Level Up Your Gaming Experience',
+    description: 'Discover, buy, and get inspired by premium, hand-picked gaming setups from the world\'s best creators.',
+    siteName: 'Gamestash',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Gamestash - Level Up Your Gaming Experience',
+    description: 'Discover, buy, and get inspired by premium, hand-picked gaming setups from the world\'s best creators.',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  verification: {
+    google: 'your-google-verification-code',
 };
 
 export default function RootLayout({

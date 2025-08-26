@@ -139,7 +139,7 @@ const data = {
     },
     {
       title: "Connect",
-      url: "/dashboard/connect",
+      url: "/dashboard/connect", 
       icon: Send,
     },
   ],

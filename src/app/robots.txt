@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gamestash.vercel.app/sitemap.xml
+
+# Block admin routes
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dashboard/
+
+# Allow important pages
+Allow: /
+Allow: /explore
+Allow: /about
+Allow: /auth
+Allow: /tos
+Allow: /p&p
+Allow: /product/*
+Allow: /developers/*
